@@ -1,0 +1,8 @@
+frontend-vue/.npm-cache/
+frontend-vue/node_modules/
+frontend-vue/dist/
+frontend-vue/frontend.console.log
+backend-springboot/target/
+backend-springboot/backend.console.log
+backend-springboot/backend.err.log
+backend-springboot/backend.out.log

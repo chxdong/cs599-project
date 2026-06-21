@@ -1,0 +1,16 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+app:
+  data-file: ../data/articles.tsv
+  min-score-threshold: 0.32
+  deepseek:
+    enabled: true
+    base-url: https://api.deepseek.com
+    model: deepseek-v4-flash
+    timeout-seconds: 25
